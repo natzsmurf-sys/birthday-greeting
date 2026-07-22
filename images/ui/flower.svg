@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+
+    <!-- Petals -->
+
+    <ellipse cx="60" cy="25" rx="16" ry="24" fill="#ffd9ea"></ellipse>
+
+    <ellipse cx="95" cy="60" rx="24" ry="16" fill="#ffd9ea"></ellipse>
+
+    <ellipse cx="60" cy="95" rx="16" ry="24" fill="#ffd9ea"></ellipse>
+
+    <ellipse cx="25" cy="60" rx="24" ry="16" fill="#ffd9ea"></ellipse>
+
+    <!-- Diagonal petals -->
+
+    <ellipse cx="36" cy="36" rx="14" ry="20" transform="rotate(-45 36 36)" fill="#ffe5f1"></ellipse>
+
+    <ellipse cx="84" cy="36" rx="14" ry="20" transform="rotate(45 84 36)" fill="#ffe5f1"></ellipse>
+
+    <ellipse cx="84" cy="84" rx="14" ry="20" transform="rotate(-45 84 84)" fill="#ffe5f1"></ellipse>
+
+    <ellipse cx="36" cy="84" rx="14" ry="20" transform="rotate(45 36 84)" fill="#ffe5f1"></ellipse>
+
+    <!-- Center -->
+
+    <circle cx="60" cy="60" r="15" fill="#ffd76b"></circle>
+
+    <circle cx="60" cy="60" r="8" fill="#ffc94b"></circle>
+
+</svg>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday!</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gift.css">
+    <link rel="stylesheet" href="css/cake.css">
+    <link rel="stylesheet" href="css/intro.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/ending.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Parisienne&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- BACKGROUND -->
+    <!-- ========================= -->
+
+    <div class="background"></div>
+
+
+    <!-- ========================= -->
+    <!-- SPARKLES -->
+    <!-- (populated by script.js on -->
+    <!-- load, at random positions -->
+    <!-- across whatever screen -->
+    <!-- size it's opened on) -->
+    <!-- ========================= -->
+
+    <div class="sparkles"></div>
+
+
+    <!-- ========================= -->
+    <!-- GIFT SCENE -->
+    <!-- ========================= -->
+
+    <section
+        class="container"
+        id="giftScene">
+
+        <h1>
+            A Special Gift
+        </h1>
+
+        <p>
+            For Our Beloved Mama Lois ❤️
+        </p>
+
+        <div
+            class="gift"
+            id="gift">
+
+            <img
+                src="images/ui/gift.png"
+                alt="Birthday Gift">
+
+        </div>
+
+        <h2>
+            Tap To Open
+        </h2>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- CAKE SCENE -->
+    <!-- ========================= -->
+
+    <section id="cakeScene">
+
+
+        <!-- ========================= -->
+        <!-- BALLOONS -->
+        <!-- (float across the whole -->
+        <!-- scene, behind the cake) -->
+        <!-- ========================= -->
+
+        <div class="balloons">
+
+            <div class="balloon b1"><span class="string"></span></div>
+            <div class="balloon b2"><span class="string"></span></div>
+            <div class="balloon b3"><span class="string"></span></div>
+            <div class="balloon b4"><span class="string"></span></div>
+            <div class="balloon b5"><span class="string"></span></div>
+            <div class="balloon b6"><span class="string"></span></div>
+            <div class="balloon b7"><span class="string"></span></div>
+
+        </div>
+
+
+        <!-- ========================= -->
+        <!-- HAPPY BIRTHDAY TITLE -->
+        <!-- ========================= -->
+
+        <h1 class="cakeTitle" id="cakeTitle">
+            Happy Birthday!
+        </h1>
+
+
+        <!-- ========================= -->
+        <!-- WISH INSTRUCTION -->
+        <!-- (its own flex slot, so it -->
+        <!-- can never overlap the -->
+        <!-- title or the cake) -->
+        <!-- ========================= -->
+
+        <div id="wishText">
+
+            Make a wish...
+
+            <span id="blowText">
+                Blow the candle
+            </span>
+
+        </div>
+
+
+        <div class="cake-container">
+
+
+            <!-- ========================= -->
+            <!-- CAKE -->
+            <!-- ========================= -->
+
+            <img
+                src="images/ui/cake.svg"
+                class="cake-svg"
+                alt="Birthday Cake">
+
+
+            <!-- ========================= -->
+            <!-- CANDLE CLICK AREA -->
+            <!-- ========================= -->
+
+            <button
+                id="candleBtn"
+                aria-label="Blow the candle">
+            </button>
+
+
+            <!-- ========================= -->
+            <!-- ENVELOPE -->
+            <!-- (hidden until the candle -->
+            <!-- is blown, then slides out -->
+            <!-- from the cake) -->
+            <!-- ========================= -->
+
+            <div
+                class="envelope"
+                id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-flap"></div>
+
+                <img
+                    src="images/ui/waxseal.svg"
+                    class="envelope-seal"
+                    alt="">
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- ENVELOPE CLICK AREA -->
+            <!-- ========================= -->
+
+            <button
+                id="envelopeBtn"
+                aria-label="Open Envelope">
+            </button>
+
+
+            <!-- ========================= -->
+            <!-- LETTER -->
+            <!-- (hidden inside the -->
+            <!-- envelope until it opens. -->
+            <!-- The image itself is the -->
+            <!-- click target, so the -->
+            <!-- hitbox always matches -->
+            <!-- what's actually visible) -->
+            <!-- ========================= -->
+
+            <img
+                src="images/ui/letter.svg"
+                id="letter"
+                class="letter-img"
+                alt="Letter — click to open">
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- INTRO SCENE -->
+    <!-- ========================= -->
+
+    <section id="introScene">
+
+        <div class="intro-content">
+
+            <h1>
+
+                Another Surprise
+                <br>
+                Is Waiting...
+
+            </h1>
+
+            <p>
+                syempre iiyak yan
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- CARDS SCENE -->
+    <!-- ========================= -->
+
+    <section id="cardsScene">
+
+        <div class="cards-container">
+
+            <div class="message-card">
+
+
+                <!-- MEMBER NAME -->
+
+                <h2 id="memberName">
+                    JC
+                </h2>
+
+
+                <!-- MEMBER MESSAGE -->
+
+                <p id="memberMessage">
+
+                    Happy Birthday Mama Lois!
+
+                    Your personalized message will appear here.
+
+                </p>
+
+
+                <!-- CARD FOOTER -->
+
+                <div class="card-footer">
+
+
+                    <!-- PAGE COUNTER -->
+
+                    <div id="pageCounter">
+
+                        1 / 27
+
+                    </div>
+
+
+                    <!-- NAVIGATION BUTTONS -->
+
+                    <div class="card-buttons">
+
+                        <button id="prevBtn">
+
+                            ◀ Previous
+
+                        </button>
+
+                        <button id="nextBtn">
+
+                            Next ▶
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- Ending Scene -->
+    <!-- ========================= -->
+
+    <section id="endingScene">
+
+        <div class="ending-content">
+
+            <div class="ending-photos">
+
+                <img
+                    src="images/members/group1.jpg"
+                    class="ending-photo photo1"
+                    alt="Group Photo">
+
+                <img
+                    src="images/members/group2.jpg"
+                    class="ending-photo photo2"
+                    alt="Group Photo">
+
+                <img
+                    src="images/members/group3.jpg"
+                    class="ending-photo photo3"
+                    alt="Group Photo">
+
+            </div>
+
+            <h1 id="missYouText">
+                Enjoy your day!
+
+                We miss you.
+            </h1>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="js/script.js"></script>
+    <script src="js/gift.js"></script>
+    <script src="js/cake.js"></script>
+    <script src="js/cards.js"></script>
+    <script src="js/music.js"></script>
+
+
+    <!-- CONFETTI -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</body>
+
+</html>

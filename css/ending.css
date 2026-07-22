@@ -1,0 +1,158 @@
+/* ==========================
+        ENDING SCENE
+========================== */
+#endingScene{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+        linear-gradient(
+            135deg,
+            #d16b8f,
+            #c85c82,
+            #b84f74
+        );
+    opacity:0;
+    pointer-events:none;
+    transition:opacity 2s ease;
+    z-index:100;
+}
+/* ==========================
+        SHOW ENDING
+========================== */
+#endingScene.show{
+    opacity:1;
+    pointer-events:auto;
+}
+/* ==========================
+        CONTENT
+========================== */
+.ending-content{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+/* ==========================
+        PHOTOS
+========================== */
+.ending-photos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:clamp(10px,3vw,24px);
+    opacity:0;
+    transform:translateY(20px);
+    transition:
+        opacity 1.5s ease,
+        transform 1.5s ease;
+}
+/* ==========================
+      PHOTO APPEAR
+========================== */
+#endingScene.show .ending-photos{
+    opacity:1;
+    transform:translateY(0);
+}
+/* ==========================
+        INDIVIDUAL PHOTOS
+   (sized with clamp so three
+   photos always fit on a
+   phone screen width, and
+   scale up on larger screens)
+========================== */
+.ending-photo{
+    width:clamp(90px,26vw,220px);
+    height:clamp(120px,34vw,280px);
+    object-fit:cover;
+    background:white;
+    padding:clamp(5px,1.5vw,10px);
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.18);
+    opacity:0;
+}
+/* ==========================
+       PHOTO POSITIONS
+========================== */
+.photo1{
+    transform:rotate(-6deg);
+}
+.photo2{
+    transform:translateY(-18px)
+            rotate(2deg);
+}
+.photo3{
+    transform:rotate(6deg);
+}
+/* ==========================
+      PHOTO ANIMATION
+========================== */
+#endingScene.show .photo1{
+    animation:
+        photoAppear 1.5s ease forwards;
+    animation-delay:1s;
+}
+#endingScene.show .photo2{
+    animation:
+        photoAppear 1.5s ease forwards;
+    animation-delay:1.5s;
+}
+#endingScene.show .photo3{
+    animation:
+        photoAppear 1.5s ease forwards;
+    animation-delay:2s;
+}
+/* ==========================
+        WE MISS YOU
+========================== */
+#missYouText{
+    margin:32px 0 0;
+    width:90vw;
+    text-align:center;
+    font-family:'Parisienne', cursive;
+    font-size:clamp(40px,10vw,76px);
+    font-weight:400;
+    color:white;
+    text-shadow:
+        0 6px 18px
+        rgba(0,0,0,.18);
+    opacity:0;
+    transform:translateY(20px);
+    pointer-events:none;
+}
+/* ==========================
+       TEXT APPEAR
+========================== */
+#endingScene.show #missYouText{
+    animation:
+        missYouAppear 2s ease forwards;
+    animation-delay:5.5s;
+}
+/* ==========================
+       ANIMATIONS
+========================== */
+@keyframes photoAppear{
+    from{
+        opacity:0;
+        transform:
+            translateY(35px)
+            scale(.92);
+    }
+    to{
+        opacity:1;
+    }
+}
+@keyframes missYouAppear{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

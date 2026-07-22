@@ -1,0 +1,63 @@
+/* ==========================
+        INTRO SCENE
+========================== */
+
+#introScene{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.35);
+
+    backdrop-filter:blur(5px);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:1s;
+
+}
+
+#introScene.show{
+
+    opacity:1;
+
+    pointer-events:auto;
+
+}
+
+.intro-content{
+
+    text-align:center;
+
+    color:white;
+
+    animation:fadeUp 1s;
+
+}
+
+.intro-content h1{
+
+    font-family:'Parisienne',cursive;
+
+    font-size:70px;
+
+    line-height:1.2;
+
+}
+
+.intro-content p{
+
+    margin-top:25px;
+
+    font-size:20px;
+
+}

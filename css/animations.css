@@ -1,0 +1,601 @@
+/* ==========================================
+        GIFT FLOAT
+========================================== */
+
+@keyframes giftFloat{
+
+    0%{
+
+        transform:
+            translateY(0)
+            rotate(-2deg);
+
+    }
+
+    25%{
+
+        transform:
+            translateY(-6px)
+            rotate(1deg);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-12px)
+            rotate(-2deg);
+
+    }
+
+    75%{
+
+        transform:
+            translateY(-6px)
+            rotate(2deg);
+
+    }
+
+    100%{
+
+        transform:
+            translateY(0)
+            rotate(-2deg);
+
+    }
+
+}
+
+
+/* ==========================================
+        GIFT OPEN
+========================================== */
+
+@keyframes giftOpen{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    30%{
+
+        transform:
+            scale(.92)
+            rotate(-4deg);
+
+    }
+
+    60%{
+
+        transform:
+            scale(1.05)
+            rotate(4deg);
+
+    }
+
+    100%{
+
+        transform:scale(.2);
+
+        opacity:0;
+
+    }
+
+}
+
+
+/* ==========================================
+        BACKGROUND
+========================================== */
+
+@keyframes bgMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+
+@keyframes floatCloud{
+
+    0%,
+    100%{
+
+        transform:
+            translate(0,0);
+
+    }
+
+    50%{
+
+        transform:
+            translate(60px,-40px);
+
+    }
+
+}
+
+
+/* ==========================================
+        PAGE
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+@keyframes titleFade{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(-25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+        HAPPY BIRTHDAY LETTER REVEAL
+   (each letter fades and slides
+   up into place individually,
+   staggered by script.js — a
+   one-time reveal, no looping)
+========================================== */
+
+@keyframes letterIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(14px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes tapGlow{
+
+    0%,
+    100%{
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+
+/* ==========================================
+        STARS
+========================================== */
+
+@keyframes twinkle{
+
+    0%,
+    100%{
+
+        opacity:.25;
+
+        transform:scale(.7);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.35);
+
+    }
+
+}
+
+
+@keyframes floatStar{
+
+    0%,
+    100%{
+
+        transform:
+            translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-10px);
+
+    }
+
+}
+
+
+/* ==========================================
+        CAKE RISE
+========================================== */
+
+@keyframes cakeRise{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateY(400px)
+            scale(.85);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+        CANDLE FLAME
+========================================== */
+
+@keyframes flameFlicker{
+
+    0%{
+
+        transform:
+            translateX(-50%)
+            scale(1)
+            rotate(-3deg);
+
+    }
+
+    50%{
+
+        transform:
+            translateX(-50%)
+            scale(1.12,.92)
+            rotate(4deg);
+
+    }
+
+    100%{
+
+        transform:
+            translateX(-50%)
+            scale(.9,1.1)
+            rotate(-2deg);
+
+    }
+
+}
+
+
+/* ==========================================
+        BLOWN OUT FLAME
+========================================== */
+
+@keyframes flameBlown{
+
+    0%{
+
+        opacity:1;
+
+        transform:
+            translateX(-50%)
+            scale(1);
+
+    }
+
+    40%{
+
+        opacity:.7;
+
+        transform:
+            translateX(-50%)
+            translateX(15px)
+            scale(1.3,.7);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:
+            translateX(-50%)
+            translateX(35px)
+            translateY(-15px)
+            scale(.2);
+
+    }
+
+}
+
+
+/* ==========================================
+        ENVELOPE REVEAL
+========================================== */
+
+@keyframes envelopeReveal{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+            translateX(-20px)
+            translateY(20px)
+            scale(.8);
+
+    }
+
+    60%{
+
+        opacity:1;
+
+        transform:
+            translateX(8px)
+            translateY(-10px)
+            scale(1.05);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+            translateX(0)
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+        LETTER RISES OUT OF ENVELOPE
+        (played once the envelope has
+        been clicked and opened)
+========================================== */
+
+@keyframes letterRiseUp{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+            translateY(10px)
+            scale(.7);
+
+    }
+
+    60%{
+
+        opacity:1;
+
+        transform:
+            translateY(-105px)
+            scale(1.05);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:
+            translateY(-115px)
+            scale(1);
+
+    }
+
+}
+
+
+/* ==========================================
+        LETTER FLOAT
+========================================== */
+
+@keyframes letterFloat{
+
+    0%{
+
+        transform:
+            translateY(-80px);
+
+    }
+
+    50%{
+
+        transform:
+            translateY(-88px);
+
+    }
+
+    100%{
+
+        transform:
+            translateY(-80px);
+
+    }
+
+}
+
+
+/* ==========================================
+        BALLOONS RISING
+        (was referenced but never
+        actually defined — balloons
+        drift upward and loop)
+========================================== */
+
+/* ==========================================
+        CARD TRANSITIONS
+========================================== */
+
+@keyframes cardOutLeft{
+
+    from{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:
+            translateX(-40px);
+
+    }
+
+}
+
+
+@keyframes cardInRight{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateX(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+@keyframes cardOutRight{
+
+    from{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:
+            translateX(40px);
+
+    }
+
+}
+
+
+@keyframes cardInLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:
+            translateX(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+            translateX(0);
+
+    }
+
+}

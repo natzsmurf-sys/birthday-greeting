@@ -1,0 +1,178 @@
+/* =====================================
+            GIFT
+===================================== */
+
+.gift{
+
+    width:260px;
+
+    margin:35px auto;
+
+    cursor:pointer;
+
+    animation:giftFloat 3s ease-in-out infinite;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.gift img{
+
+    width:100%;
+
+    display:block;
+
+    user-select:none;
+
+    pointer-events:none;
+
+    filter:drop-shadow(0 20px 35px rgba(0,0,0,.18));
+
+    transition:
+        transform .35s,
+        filter .35s,
+        opacity .6s;
+
+}
+
+/* =====================================
+            HOVER
+===================================== */
+
+.gift:hover img{
+
+    transform:
+        scale(1.05)
+        rotate(-3deg);
+
+    filter:
+        drop-shadow(0 25px 45px rgba(255,255,255,.45));
+
+}
+
+/* =====================================
+         OPEN ANIMATION
+===================================== */
+
+.gift.opening img{
+
+    animation:giftOpen .8s ease forwards;
+
+}
+
+/* =====================================
+          MAGIC LIGHT
+===================================== */
+
+.gift::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:20px;
+
+    height:20px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:0;
+
+    filter:blur(12px);
+
+    pointer-events:none;
+
+}
+
+.gift.opening::before{
+
+    animation:magicGlow .9s forwards;
+
+}
+
+@keyframes magicGlow{
+
+    0%{
+
+        opacity:0;
+
+        width:20px;
+
+        height:20px;
+
+    }
+
+    50%{
+
+        opacity:.9;
+
+        width:180px;
+
+        height:180px;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        width:340px;
+
+        height:340px;
+
+    }
+
+}
+
+/* =====================================
+        GIFT SHADOW
+===================================== */
+
+.gift::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-18px;
+
+    transform:translateX(-50%);
+
+    width:120px;
+
+    height:18px;
+
+    background:rgba(0,0,0,.12);
+
+    border-radius:50%;
+
+    filter:blur(10px);
+
+    z-index:-1;
+
+}
+
+/* =====================================
+      DISABLE SELECTION
+===================================== */
+
+.gift,
+.gift img{
+
+    -webkit-user-drag:none;
+
+    user-select:none;
+
+}

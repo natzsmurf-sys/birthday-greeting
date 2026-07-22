@@ -1,0 +1,258 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        -45deg,
+        #ff6f9c,
+        #ff85ac,
+        #ff9dbe,
+        #ff85ac,
+        #ff6f9c
+    );
+
+    background-size:500% 500%;
+
+    animation:bgMove 18s ease infinite;
+
+}
+
+/* ==========================
+   BACKGROUND
+========================== */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-2;
+
+}
+
+.background::before,
+.background::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.35;
+
+    animation:floatCloud 12s ease-in-out infinite;
+
+}
+
+.background::before{
+
+    background:#ff8fc2;
+
+    top:-120px;
+
+    left:-120px;
+
+}
+
+.background::after{
+
+    background:#ffb7da;
+
+    bottom:-150px;
+
+    right:-120px;
+
+    animation-delay:6s;
+
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.container{
+
+    width:min(92vw,500px);
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:40px 24px;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+/* ==========================
+   TITLE
+========================== */
+
+h1{
+
+    font-family:'Parisienne',cursive;
+
+    font-size:clamp(54px,10vw,78px);
+
+    color:white;
+
+    margin-bottom:18px;
+
+    text-shadow:
+        0 6px 18px rgba(0,0,0,.18);
+
+}
+
+p{
+
+    font-size:clamp(18px,4vw,24px);
+
+    color:white;
+
+    margin-bottom:45px;
+
+    line-height:1.6;
+
+}
+
+h2{
+
+    margin-top:40px;
+
+    font-size:18px;
+
+    letter-spacing:3px;
+
+    color:white;
+
+    text-transform:uppercase;
+
+    opacity:.9;
+
+}
+
+/*=========================
+     SPARKLES
+=========================*/
+
+.sparkles{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:16px;
+
+    height:16px;
+
+    background:white;
+
+    clip-path:
+        polygon(
+            50% 0%,
+            61% 35%,
+            100% 50%,
+            61% 65%,
+            50% 100%,
+            39% 65%,
+            0% 50%,
+            39% 35%
+        );
+
+    filter:
+        drop-shadow(
+            0 0 6px
+            white
+        );
+
+    animation:
+
+        twinkle 3s infinite,
+
+        floatStar 8s ease-in-out infinite;
+
+}
+
+.diamond{
+
+    position:absolute;
+
+    width:11px;
+
+    height:11px;
+
+    background:white;
+
+    transform:rotate(45deg);
+
+    animation:twinkle 4s infinite;
+
+    box-shadow:0 0 6px white;
+
+}
+
+.dot{
+
+    position:absolute;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:white;
+
+    box-shadow:0 0 10px white;
+
+    animation:twinkle 5s infinite;
+
+}

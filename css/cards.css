@@ -1,0 +1,316 @@
+/* ==========================
+        CARDS SCENE
+========================== */
+
+#cardsScene{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    opacity:0;
+    pointer-events:none;
+
+    transition:opacity .8s;
+
+}
+
+#cardsScene.show{
+
+    opacity:1;
+    pointer-events:auto;
+
+}
+
+/* ==========================
+        CONTAINER
+========================== */
+
+.cards-container{
+
+    width:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    padding:clamp(16px,5vw,40px) clamp(12px,4vw,20px);
+
+}
+
+/* ==========================
+       MESSAGE LETTER
+   (no photo — sized so a long
+   message fits, and scrolls on
+   its own if it's still too
+   tall for the screen. Phone
+   sizing comes first: width
+   and height are both based on
+   viewport units, not fixed
+   pixels)
+========================== */
+
+.message-card{
+
+    position:relative;
+
+    width:min(94vw,600px);
+
+    max-height:min(82vh,700px);
+
+    background:
+        linear-gradient(
+            180deg,
+            #fffefc 0%,
+            #fffaf4 100%
+        );
+
+    border:1px solid #f2d8e4;
+
+    outline:1px solid rgba(255,255,255,.92);
+    outline-offset:-8px;
+
+    border-radius:14px;
+
+    padding:clamp(24px,6vw,36px) clamp(20px,6vw,44px) clamp(22px,5vw,32px);
+
+    display:flex;
+    flex-direction:column;
+
+    text-align:center;
+
+    box-shadow:
+        0 18px 40px rgba(0,0,0,.12),
+        0 6px 10px rgba(0,0,0,.05);
+
+    opacity:0;
+
+    transform:
+        translateY(60px)
+        scale(.95)
+        rotate(-0.3deg);
+
+    transition:
+        opacity .8s,
+        transform .8s;
+
+}
+
+/* ==========================
+            NAME
+========================== */
+
+#memberName{
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:clamp(20px,5vw,24px);
+
+    font-weight:500;
+
+    color:#b86a83;
+
+    letter-spacing:.3px;
+
+    margin-bottom:16px;
+
+    flex-shrink:0;
+
+}
+
+/* ==========================
+          MESSAGE
+   (this is the part that
+   scrolls — name, counter and
+   buttons stay put, so a very
+   long letter never breaks
+   the layout, on phone or
+   otherwise)
+========================== */
+
+#memberMessage{
+
+    width:100%;
+
+    margin:0;
+
+    flex:1;
+
+    min-height:0;
+
+    overflow-y:auto;
+
+    -webkit-overflow-scrolling:touch;
+
+    font-size:clamp(15px,4vw,18px);
+
+    line-height:1.8;
+
+    color:#555;
+
+    white-space:pre-line;
+
+    text-align:left;
+
+    padding-right:6px;
+
+}
+
+
+/* Slim, unobtrusive scrollbar
+   on browsers that support it */
+
+#memberMessage::-webkit-scrollbar{
+
+    width:5px;
+
+}
+
+#memberMessage::-webkit-scrollbar-thumb{
+
+    background:rgba(184,106,131,.35);
+
+    border-radius:10px;
+
+}
+
+/* ==========================
+        FOOTER
+========================== */
+
+.card-footer{
+
+    margin-top:16px;
+
+    flex-shrink:0;
+
+}
+
+#pageCounter{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#999;
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================
+          BUTTONS
+========================== */
+
+.card-buttons{
+
+    display:flex;
+
+    gap:14px;
+
+}
+
+.card-buttons button{
+
+    flex:1;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:clamp(12px,3.5vw,15px);
+
+    cursor:pointer;
+
+    background:#ff5b8f;
+
+    color:white;
+
+    font-size:clamp(14px,3.6vw,16px);
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.card-buttons button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 8px 18px rgba(255,91,143,.35);
+
+}
+
+/* ==========================
+      FIRST APPEAR
+========================== */
+
+#cardsScene.show .message-card{
+
+    opacity:1;
+
+    transform:
+        translateY(0)
+        scale(1)
+        rotate(0deg);
+
+}
+
+/* ==========================
+       CARD SWITCH
+========================== */
+
+.cardInRight{
+
+    animation:cardInRight .35s ease;
+
+}
+
+.cardOutLeft{
+
+    animation:cardOutLeft .22s ease;
+
+}
+
+.cardInLeft{
+
+    animation:cardInLeft .35s ease;
+
+}
+
+.cardOutRight{
+
+    animation:cardOutRight .22s ease;
+
+}
+
+/* ==========================
+      LETTER FLOWER
+========================== */
+
+.message-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:12px;
+    left:12px;
+
+    width:70px;
+    height:70px;
+
+    background:url("../images/ui/flower.svg") no-repeat center;
+    background-size:contain;
+
+    opacity:.10;
+
+    pointer-events:none;
+
+}
