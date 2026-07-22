@@ -12,9 +12,11 @@ body{
 
     font-family:'Poppins',sans-serif;
 
-    height:100vh;
+    min-height:100vh;
 
-    overflow:hidden;
+    min-height:100dvh;
+
+    overflow-y:auto;
 
     display:flex;
 
@@ -114,7 +116,7 @@ body{
 
     text-align:center;
 
-    padding:40px 24px;
+    padding:clamp(20px,6vh,40px) 24px;
 
     position:relative;
 
@@ -130,11 +132,11 @@ h1{
 
     font-family:'Parisienne',cursive;
 
-    font-size:clamp(54px,10vw,78px);
+    font-size:clamp(44px,10vw,78px);
 
     color:white;
 
-    margin-bottom:18px;
+    margin-bottom:10px;
 
     text-shadow:
         0 6px 18px rgba(0,0,0,.18);
@@ -143,11 +145,11 @@ h1{
 
 p{
 
-    font-size:clamp(18px,4vw,24px);
+    font-size:clamp(16px,4vw,24px);
 
     color:white;
 
-    margin-bottom:45px;
+    margin-bottom:clamp(18px,4vh,45px);
 
     line-height:1.6;
 
@@ -155,9 +157,9 @@ p{
 
 h2{
 
-    margin-top:40px;
+    margin-top:clamp(16px,4vh,40px);
 
-    font-size:18px;
+    font-size:16px;
 
     letter-spacing:3px;
 

@@ -4,9 +4,9 @@
 
 .gift{
 
-    width:260px;
+    width:min(52vw,260px);
 
-    margin:35px auto;
+    margin:20px auto;
 
     cursor:pointer;
 
