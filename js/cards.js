@@ -26,9 +26,13 @@ JC`
 
 Hiii maa, happy happy birthday!
 
-Sana masaya ang araw mo kahit wala kami diyan sa Davao.
+Syempre eefortan namin to kasi anak mo kami HAHAHAHA. Thank you for being the best non biological mother namin! We always feel safe around you and even though wala ka na sa SSC, you're still there to fight for us. I will keep the values and lessons you thought me throughout our time together.
 
-Naalala ko na sinabi mo dati na gusto mong makatanggap ng ganito sa birthday mo, kaya inaral ko talaga ang HTML, CSS, at JavaScript para magawa 'to.
+Thank you rin nung time andun ka when I'm so problematic and hindi ka naiinis sa pag rarant ko lalo na sa lovelife. Wag ka mag alala ma makakahanap din ako ng angel someday. I really miss yung pag simba natin every sunday, dahil sayo nakakapag simba ulit ako after many years kahit may mga demonyo tayo kasama ayyy. 
+
+Sana masaya ka today syempre birthday mo bawal dapat malungkot. Madami ka pa babasahin sa mga kapatid ko kaya iniksian ko lang to hehehe. Syempre iiyak yan, Tamaaaaa 
+
+Naalala ko na sinabi mo dati na gusto mong makatanggap ng ganito sa birthday mo, kaya inaral ko talaga ang HTML, CSS, at JavaScript para magawa 'to. 
 
 I hope you like it.
 
@@ -60,7 +64,12 @@ I love you so much, Ma! Happiest Birthday again! Enjoy your special day, and see
 
 Love,
 Jude` },
-        { name: "Kurt", message: "" },
+        { name: "Kurt", message: `Dear Mama Lois,
+
+HAPPYBIRTHDAY MAMA LOISSS😘🤗🤗🤗😊, I wish for u na mag karon ng magandang araw and makapag date kayo ni papa hehe miss na miss na miss nanamin kayo 😭😭😭 but we're going to wait para makapag bonding ulit us, and I  hope na mag karon kadin po ng time para makapag rest ka kasi I know na dami mo nang work and wag sobrang sagarin ang sarili okieeeeee chat ka po sa IT boys pag may umaaway sayo sa work mo sendan namin ng death threats para tigilan ka🤗🤗hehe, anyways HAPPY HAPPY BIRTHDAY SA SOBRANG GANDA KONG MAMA LOIS🤗🤗 I WISH U ALL THE BEST IN LIFE AND I WILL ALWAYS MENTION U AND PAPA SA PRAYERS KO🙏stay safe and be happy for your special day, babyee ILOVEYOUSOMUCHMAMA😊😊
+
+Love,
+Kurt` },
         { name: "Nicky", message: `Dear Mama Lois,
 
 Hi po miss masayang ka arawan sainyo BHAHAHAHAH de jok happy birthday po sa pinaka maganda at pinaka mabait na tao sa buong planet miss thank you po sa lahat ng mga ginawa niyo po saamin specially saakin thank you po miss sa pag tulong saakin sa sobrang kungkot kong buhay napasaya niyo ako kahit sobrang lungkot ko.
@@ -69,9 +78,26 @@ sorry miss me lasing simula sa pangalawang thank you hehe wala ako masabi miss k
 
 Love,
 Nicky` },
-        { name: "Sherbie", message: "" },
-        { name: "Eizen", message: "" },
-        { name: "Kelly", message: "" },
+        { name: "Sherbie", message: `Dear Mama Lois,
+
+Happy, happy birthday!
+
+HELLO MAA!! I wanted to take a moment today to send you my warmest wishes and express how truly grateful I am for you. Looking back at my Senior High School days and our time together in SSC kahit super short time lang po, I realize just how lucky we were to have you as our teacher and SAO.
+
+Thank you so much for your endless patience, dedication, and guidance. Hindi lang po kayo basta naga-advise sa org o nagtuturo ng lessons you were genuinely helping us navigate our journey and grow into better individuals super thankful po ako na isa isa nyo po kami pinursue and makilala ng lubusan kahit super dami namin and hindi po ako pala open up but andun ka po para makinig and intindihin kamii, Your support meant the world to us, lalo na nung sobrang busy at nakaka-stress ang school, and your presence always brought clarity and encouragement whenever we needed it most.
+
+I hope your special day is filled with as much joy, love, and laughter as you bring to everyone around you. Wishing you good health, happiness, and continued success in everything you do. Deserve niyo po ang lahat ng blessings uwiii ka na po maa!!
+
+Enjoy your birthday po!
+
+Love,
+Sherbie` },
+        { name: "Kelly", message: `Dear Mama Lois,
+
+Ms, Enjoy your birthday wag na mag pa stress take care of your health po, miss ko na po ikaw always remember na mahal na mahal ka naming mga anak mo, and so thankful po na naging part ka ng buhay ko, kaya enjoy your day Ma, HAPPY BIRTHDAY PO
+
+Love,
+Kelly` },
         { name: "Seb", message: `Dear Mama Lois,
 
 thank you for being my guiding light miss lois. joining the ssc fam was the best thing that happened sa buong college life ko, dahil sayo miss nakakilala ako ng 30+ na kapatid na na same wavelength sa akin, it helped me get through the school year. I wish you nothing but the best things in life starting today. luv u miss lois!
@@ -131,7 +157,12 @@ Happy birthday ms lois! Ingat palagi ms dadayo kami dyan pag nakapag ipon ipon n
 
 Love,
 Maganda at poging anak` },
-        { name: "Faye", message: "" },
+        { name: "Faye", message: `Dear Mama Lois,
+
+Happy Birthday, Mama Lois! I want to take a moment to express my gratitude for the short time we’ve spent bonding together. I truly appreciate you. All the memories we’ve created will always be cherished. Thank you for always listening to our rants and helping us with our struggles, both in school and in our personal lives. I love you always, Ma. We’ll always be here for you. Imissyouuu and see youuu soonest 
+
+Love,
+Faye` },
         { name: "Joice", message: `Dear Mama Lois,
 
 Hi, Ms!
@@ -144,7 +175,18 @@ Happy Birthday again, Ms! I love and miss you po so much! See you soon pooo! �
 
 Love,
 Joice 💘` },
-        { name: "Ali", message: "" },
+        { name: "Ali", message: `Dear Mama Lois,
+
+Happy, happy birthday, Mama Lois! 
+
+​I just want to take a moment today to tell you how truly grateful we are for you. Thank you so much for existing po. You have such a sweet, rare soul and a light in you that just brightens up everywhere you go. Even on tough days, your optimism and strength always end up lifting the rest of us up.
+
+​Please always remember po na no matter the distance, and no matter where life takes any of us, you will always and forever be our Mama. Nothing will ever change that. All of us (mga anak) carry your inspiring words with us every single day—you’ve guided us and helped us in ways you probably don't even realize.
+
+​May God pour out endless blessings on you this year, keep you safe, and fill your heart with so much peace and joy. We love you and miss you so, so much, Mama(ESPECIALLY ME!!!). Have the happiest birthday po!!!
+
+Love,
+Ali` },
         { name: "Lovi", message: `Dear Mama Lois,
 
 i’ve honestly run out of words to express my gratitude, and i’m pretty sure i’ve told you this countless times already, but you are such a huge part of who i am today.
@@ -192,10 +234,24 @@ mahal na mahal ka po namin ms, kayo po ni doc! please take care always, we reall
 
 Love,
 Thea (one of your tulips) 🌷` },
-        { name: "Duanne", message: "" },
-        { name: "Abegail", message: "" },
-        { name: "Angel", message: "" },
-        { name: "Jillian", message: "" },
+        { name: "Duanne", message: `Dear Mama Lois,
+
+Happy, happy, happy birthday! I miss you so, so much.
+
+You know Ms. I’ve never really been the type of student na mahilig mag-dikit o lumapit sa mga profs. But with you, it was different. Idk, but from the very start, there was just something about you na I find super comforting. You made me feel safe.
+
+Before I even realize, yung HQ natin became my favorite place to be. Yung pakiramdam na alam naming nandoon ka  after class pupunta kami kahit para lang tumambay, mag chikahan, o bumati lang sayo ang gaan-gaan sa pakiramdam. You became my safe space without even trying.
+
+I remember that one time na I felt like everything was falling apart. In that exact moment, ikaw agad yung naisip kong puntahan. And true enough, you were right there, ready to listen to me without any judgment. You saved me that day, Mama Lois. Isa ka sa mga naging dahilan kung bakit ako nag hold on nung mga oras na gusto ko nang sumuko. Thank you so much for existing. For being there..
+
+Wala akong ibang wish for you today kundi matupad lahat ng desires ng puso mo. Truth be told, hindi na talaga ako masyadong nagdarasal ngayon Ms huhu, but I really hope God gives you good health, continuous peace of mind, and endless abundance in everything you do. Sana ngayong araw at sa buong taon na to at sa mga susunod pa, ikaw naman yung maalagaan at maiparamdam sayo kung gaano ka kahalaga. I hope life gives back to you all the warmth, love, and care na palagi mong binibigay sa amin and even more..You deserve a life filled with genuine happiness, peace, and endless blessings.
+
+Thank you for being so much more than a teacher to me. Thank you for being my safe space, my guiding light, and someone I will always look up to. Lahat ng tinuro mo sa akin/saamin hindi lang sa school, kundi sa buhay babaunin ko kahit saan ako makakarating.
+
+I hope your day is filled with love and all the great things in the world. I love you, Mama Lois!
+
+Love,
+Dudu` },
         { name: "Cristel", message: `Dear Mama Lois,
 
 Happy Birthday, Ms. Lois! 🌸✨
@@ -203,7 +259,17 @@ Thank you for always being so supportive, kind, and approachable. Working/learni
 
 Love,
 telly💗` },
-        { name: "Lee", message: "" }
+        { name: "Lee", message: `Dear Mama Lois,
+
+Happy, happy birthday to our one and only Mommy! 🥳💗 We miss you so, so much. We hope you're happy, enjoying life, and making beautiful memories with Daddy. We pray that God blesses you with good health, endless happiness, and all the love you truly deserve.
+
+Thank you for being the amazing person that you are. Even though you're far away now, you never forget about us. You always make time for us, check up on us, care for us, and love us like we're your own. You always remind us that whenever we feel like no one loves us, you'll always be here loving us and that means more than you'll ever know.
+We're so thankful that we met you, Mommy. Having you in our lives is such a blessing, and we couldn't ask for anyone better.
+
+I love you so much, Mommy Lois. Please come home soon. 🥺💗 I miss you more than words can say, even though I'm so quiet whenever we're in the same room. Just know that I always treasure every moment with you. Enjoy your special day you deserve all the love and happiness in the world. Happy birthday! 🎂💗
+
+Love,
+Lee` }
 
     ];
 
